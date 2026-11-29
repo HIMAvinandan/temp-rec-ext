@@ -3,6 +3,7 @@
 
 **Repository role:** Adapted Corlate/OctoberCMS theme repository; retained as a supporting template/fork location pending confirmation of current use and provenance.
 **Project state:** README identifies upstream theme and adaptation; current use unverified.
+**Evidence quality:** Repository-observed upstream/theme attribution and adaptation notes; current project use unverified.
 **Central dossier:** https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/ordinal-web-integration/README.md
 **Source:** Xone `main` @ `4d8285f738bf`
 
