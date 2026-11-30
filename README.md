@@ -3,13 +3,33 @@
 <!-- XONE-PROJECT-SYNC:START -->
 ## Xone project record — Ordinal Web and Integration Initiatives (PRJ-006)
 
-**Repository role:** Adapted Corlate/OctoberCMS theme repository; retained as a supporting template/fork location pending confirmation of current use and provenance.
-**Project state:** README identifies upstream theme and adaptation; current use unverified.
-**Evidence quality:** Repository-observed upstream/theme attribution and adaptation notes; current project use unverified.
-**Central dossier:** https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/ordinal-web-integration/README.md
-**Source:** Xone `main` @ `74ac92bcebbd`
+### Project context
+This repository is mapped to **Ordinal Web and Integration Initiatives** in Xone. HIMAvinandan-maintained adapted Corlate/OctoberCMS theme repository, retained as a possible supporting web-template component; upstream attribution and current project use are documented centrally in Xone.
+**Project register:** [Xone central project register](https://github.com/HIMAvinandan/xone/tree/main/PROJECTS)
 
-_This managed project-information section is synchronised from Xone. Repository-specific technical instructions below remain maintained at this location._
+### Repository purpose and responsibility
+**Repository:** [HIMAvinandan/temp-rec-ext](https://github.com/HIMAvinandan/temp-rec-ext)
+**Repository role:** Adapted Corlate/OctoberCMS theme repository; retained as a supporting template/fork location pending confirmation of current use and provenance.
+**Responsibility boundary:** This mapped role does not imply that every related component is integrated, deployed or operational.
+
+### Current state and evidence
+**Recorded state:** README identifies upstream theme and adaptation; current use unverified.
+**Evidence quality:** Repository-observed upstream/theme attribution and adaptation notes; current project use unverified.
+A README or repository description is documentation evidence, not proof of successful tests, active deployment, provider entitlement or production operation. Verify implementation and runtime status separately.
+
+### Architecture, dependencies and operating boundaries
+The repository participates through the role recorded above: Adapted Corlate/OctoberCMS theme repository; retained as a supporting template/fork location pending confirmation of current use and provenance.
+Treat interfaces, credentials, data flows and deployment relationships as unverified unless local technical documentation or reproducible tests establish them. Repository membership does not itself confer authority, access or custody.
+
+### Security and data handling
+Do not commit credentials, access tokens, private keys, recovery material or sensitive personal data. Keep secrets in approved secret stores; document safe secret names and custody boundaries, never secret values. Apply least privilege and verify external controls independently.
+
+### Documentation navigation and provenance
+**Authoritative project dossier:** [authoritative Xone project dossier](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/ordinal-web-integration/README.md)
+**Xone source revision:** `main` @ `0f56fdd98fd7`
+**Local documentation:** Maintain repository-specific setup, interfaces, configuration, tests, troubleshooting, security and deployment instructions here. Xone is authoritative for project-level purpose, relationships, decisions and overall state.
+
+_This managed section is synchronised from Xone. Local technical material outside these markers is preserved and remains maintained at this repository._
 <!-- XONE-PROJECT-SYNC:END -->
 
 Corlate
